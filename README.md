@@ -1,32 +1,24 @@
-# Inventario POO
+# Sistema de Inventario con POO
 
-App de consola para gestionar un inventario de productos usando programación orientada a objetos.
+Aplicación de terminal para gestionar productos, ventas y stock usando Programación Orientada a Objetos. Incluye persistencia en JSON y funciones reutilizables de búsqueda.
 
-## Descripción
+## Funcionalidades
+- Añadir productos con nombre, cantidad y precio.
+- Vender productos con validación de stock.
+- Buscar productos por nombre.
+- Ver inventario completo con valor total por producto.
+- Persistencia de datos en archivo JSON.
 
-Este proyecto permite agregar productos al inventario, vender unidades, buscar productos y ver el stock disponible. Los productos se guardan en memoria durante la ejecución.
+## Tecnologías
+- Python 3
+- JSON para almacenamiento
+- Módulos estándar
 
-## Características
+## Lo que aprendí
+- Programación Orientada a Objetos: clases, atributos, métodos, `__init__`.
+- Herencia y uso de `super()` en proyectos posteriores.
+- Validaciones de negocio (stock insuficiente, producto duplicado).
+- Funciones reutilizables como `buscar_producto()`.
 
-- Añadir productos con nombre, cantidad y precio
-- Vender productos y actualizar el stock
-- Buscar productos por nombre
-- Mostrar el inventario disponible con valores totales
-
-## Requisitos
-
-- Python 3 instalado
-
-## Uso
-
-1. Abre una terminal en el directorio del proyecto
-2. Ejecuta:
-   ```bash
-   python inventario-POO.py
-   ```
-3. Selecciona una opción del menú:
-   - `1` para añadir producto
-   - `2` para vender producto
-   - `3` para buscar producto
-   - `4` para ver inventario
-   - `5` para salir
+## Estado
+Proyecto completado. Primer acercamiento a POO aplicada a un caso real.
